@@ -1,0 +1,25 @@
+{
+  "name": "vrindelycker",
+  "sources": [
+    {
+      "dir": "src",
+      "subdirs": true
+    }
+  ],
+  "package-specs": {
+    "module": "esmodule",
+    "in-source": true
+  },
+  "suffix": ".jsx",
+  "dependencies": [
+    "@rescript/react"
+  ],
+  "compiler-flags": [],
+  "warnings": {
+    "number": "-44-45"
+  },
+  "jsx": {
+    "version": 4,
+    "preserve": true
+  }
+}
